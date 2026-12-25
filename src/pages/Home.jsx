@@ -3,7 +3,10 @@ import { phones } from '../data/phones'
 import Carousel3D from '../components/Carousel3D'
 import PhoneArt from '../components/PhoneArt'
 import Reveal from '../components/Reveal'
-import { testPixelSrc } from '../assets/testPixel'
+import { auroraSrc } from '../assets/aurora'
+import { heroLineupSrc } from '../assets/heroLineup'
+import { lifestyleHandSrc } from '../assets/lifestyleHand'
+import { macroDetailSrc } from '../assets/macroDetail'
 
 const compareRows = [
   ['Display', '3.5″ LCD · 320 × 480', '6.3″ OLED · ProMotion 120 Hz'],
@@ -30,15 +33,13 @@ export default function Home({ onOpenPhone }) {
     <main>
       {/* ================= HERO ================= */}
       <section className="relative overflow-hidden bg-black text-white">
-        <div
-          className="absolute inset-0 opacity-70 animate-hero-drift"
-          style={{
-            background:
-              'radial-gradient(ellipse 80% 55% at 20% 0%, rgba(94,92,230,0.65), transparent 60%), radial-gradient(ellipse 70% 50% at 85% 15%, rgba(191,90,242,0.6), transparent 60%), radial-gradient(ellipse 90% 60% at 50% 110%, rgba(41,151,255,0.5), transparent 65%)',
-          }}
+        <img
+          src={auroraSrc}
+          alt=""
+          className="absolute inset-0 h-full w-full object-cover opacity-55 animate-hero-drift"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black" />
-        <div className="relative mx-auto max-w-6xl px-6 pt-36 pb-28 text-center sm:pt-44">
+        <div className="relative mx-auto max-w-6xl px-6 pt-36 pb-16 text-center sm:pt-44">
           <Reveal>
             <p className="text-sm font-semibold uppercase tracking-[0.3em] text-white/60">
               2007 — 2025 · Six icons
@@ -72,6 +73,13 @@ export default function Home({ onOpenPhone }) {
             </div>
           </Reveal>
         </div>
+        <Reveal delay={200} className="relative mx-auto max-w-6xl px-6 pb-24">
+          <img
+            src={heroLineupSrc}
+            alt="Six generations of iPhone standing in a row, evolving from the original 2007 model to the latest"
+            className="w-full rounded-[2rem] card-shadow-lg animate-float-slow"
+          />
+        </Reveal>
       </section>
 
       {/* ================= 3D CAROUSEL ================= */}
@@ -194,15 +202,11 @@ export default function Home({ onOpenPhone }) {
       <section className="bg-[#f5f5f7]">
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-28 lg:grid-cols-2">
           <Reveal>
-            <div
-              className="relative flex min-h-[320px] items-end justify-center overflow-hidden rounded-[2rem] card-shadow-lg"
-              style={{ background: 'linear-gradient(160deg, #f6c177, #eb6f92 55%, #7c5cbf)' }}
-            >
-              <div className="absolute top-6 left-7 text-6xl font-bold text-white/20">{phones[5].year}</div>
-              <div className="w-44 translate-y-10">
-                <PhoneArt phone={phones[5]} />
-              </div>
-            </div>
+            <img
+              src={lifestyleHandSrc}
+              alt="A hand holding a modern iPhone in warm golden light"
+              className="w-full rounded-[2rem] card-shadow-lg object-cover"
+            />
           </Reveal>
           <div>
             <Reveal>
@@ -269,15 +273,11 @@ export default function Home({ onOpenPhone }) {
             </Reveal>
           </div>
           <Reveal className="order-1 lg:order-2">
-            <div
-              className="relative flex min-h-[320px] items-end justify-center overflow-hidden rounded-[2rem] card-shadow-lg"
-              style={{ background: `linear-gradient(160deg, #101014, #1d1d24 60%, ${phones[1].accent[1]}55)` }}
-            >
-              <div className="absolute top-6 left-7 text-6xl font-bold text-white/15">{phones[1].year}</div>
-              <div className="w-44 translate-y-10">
-                <PhoneArt phone={phones[1]} />
-              </div>
-            </div>
+            <img
+              src={macroDetailSrc}
+              alt="Macro photograph of a smartphone's polished metal frame and camera lens"
+              className="w-full rounded-[2rem] card-shadow-lg object-cover"
+            />
           </Reveal>
         </div>
       </section>
@@ -321,19 +321,6 @@ export default function Home({ onOpenPhone }) {
             </p>
           </Reveal>
         </div>
-      </section>
-
-      {/* ================= BASE64 TEST ================= */}
-      <section className="mx-auto max-w-6xl px-6 py-16 text-center">
-        <p className="text-sm font-medium uppercase tracking-wide text-[#86868b]">
-          Base64 image test — a 10 × 10 PNG stored as text, rendered by the browser
-        </p>
-        <img
-          src={testPixelSrc}
-          alt="Tiny white test square stored as base64 text"
-          className="mx-auto mt-6 h-[100px] w-[100px] border border-black/10 bg-white"
-          style={{ imageRendering: 'pixelated' }}
-        />
       </section>
     </main>
   )
