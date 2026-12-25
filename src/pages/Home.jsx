@@ -3,6 +3,7 @@ import { phones } from '../data/phones'
 import Carousel3D from '../components/Carousel3D'
 import PhoneArt from '../components/PhoneArt'
 import Reveal from '../components/Reveal'
+import { testPixelSrc } from '../assets/testPixel'
 
 const compareRows = [
   ['Display', '3.5″ LCD · 320 × 480', '6.3″ OLED · ProMotion 120 Hz'],
@@ -320,6 +321,19 @@ export default function Home({ onOpenPhone }) {
             </p>
           </Reveal>
         </div>
+      </section>
+
+      {/* ================= BASE64 TEST ================= */}
+      <section className="mx-auto max-w-6xl px-6 py-16 text-center">
+        <p className="text-sm font-medium uppercase tracking-wide text-[#86868b]">
+          Base64 image test — a 10 × 10 PNG stored as text, rendered by the browser
+        </p>
+        <img
+          src={testPixelSrc}
+          alt="Tiny white test square stored as base64 text"
+          className="mx-auto mt-6 h-[100px] w-[100px] border border-black/10 bg-white"
+          style={{ imageRendering: 'pixelated' }}
+        />
       </section>
     </main>
   )
