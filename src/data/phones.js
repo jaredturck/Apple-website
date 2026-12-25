@@ -44,7 +44,7 @@ export const phones = [
       'There was no App Store at launch; Apple suggested web apps were “a pretty sweet solution”. The App Store arrived a year later and changed everything again.',
     ],
     model3d: {
-      height: 115, width: 61, depth: 11.6, radius: 8,
+      height: 115, width: 61, depth: 11.6, radius: 8, edgeBevel: 3.4, frameRoughness: 0.16,
       body: '#c8c9cc', bodyMetalness: 0.9, bodyRoughness: 0.35,
       backPanel: '#d7d8da', backBand: '#17181a', frame: '#e8e8ea',
       screenStyle: 'bezel', homeButton: true, touchIdRing: false,
@@ -95,7 +95,7 @@ export const phones = [
       'At 9.3 mm it was the thinnest smartphone in the world at launch.',
     ],
     model3d: {
-      height: 115.2, width: 58.6, depth: 9.3, radius: 3,
+      height: 115.2, width: 58.6, depth: 9.3, radius: 3, edgeBevel: 0.8, frameRoughness: 0.18,
       body: '#d9dadc', bodyMetalness: 1.0, bodyRoughness: 0.25,
       backPanel: '#101012', backBand: null, frame: '#e3e4e6',
       screenStyle: 'bezel', homeButton: true, touchIdRing: false,
@@ -146,7 +146,7 @@ export const phones = [
       'iOS 7, which launched with the 5s, was Jony Ive’s radical flat redesign — the biggest visual change in iPhone history.',
     ],
     model3d: {
-      height: 123.8, width: 58.6, depth: 7.6, radius: 5,
+      height: 123.8, width: 58.6, depth: 7.6, radius: 5, edgeBevel: 1.2, frameRoughness: 0.34,
       body: '#e3c98f', bodyMetalness: 0.95, bodyRoughness: 0.32,
       backPanel: '#ecd9a4', backBand: null, frame: '#f0dfa8',
       screenStyle: 'bezel', homeButton: true, touchIdRing: true,
@@ -197,7 +197,7 @@ export const phones = [
       'Apple said iPhone X was in development for over five years — the roadmap began around 2012.',
     ],
     model3d: {
-      height: 143.6, width: 70.9, depth: 7.7, radius: 11,
+      height: 143.6, width: 70.9, depth: 7.7, radius: 11, edgeBevel: 1.6, frameRoughness: 0.2,
       body: '#3a3a3f', bodyMetalness: 0.9, bodyRoughness: 0.3,
       backPanel: '#26262b', backBand: null, frame: '#8e8e96',
       screenStyle: 'full', homeButton: false, touchIdRing: false,
@@ -248,7 +248,7 @@ export const phones = [
       'Apple said removing the charger would cut over two million metric tons of carbon emissions a year.',
     ],
     model3d: {
-      height: 146.7, width: 71.5, depth: 7.4, radius: 7,
+      height: 146.7, width: 71.5, depth: 7.4, radius: 7, edgeBevel: 0.7, frameRoughness: 0.36,
       body: '#2f4b7c', bodyMetalness: 0.7, bodyRoughness: 0.4,
       backPanel: '#31558f', backBand: null, frame: '#5b7db1',
       screenStyle: 'full', homeButton: false, touchIdRing: false,
@@ -299,7 +299,7 @@ export const phones = [
       'Eighteen years separate iPhone 17 from the original — and the original’s entire storage range tops out at half of one 4K video shot on the 17.',
     ],
     model3d: {
-      height: 149.6, width: 71.5, depth: 8.0, radius: 12,
+      height: 149.6, width: 71.5, depth: 8.0, radius: 12, edgeBevel: 1.8, frameRoughness: 0.3,
       body: '#b9c4de', bodyMetalness: 0.75, bodyRoughness: 0.35,
       backPanel: '#cdd6ec', backBand: null, frame: '#e6ebf7',
       screenStyle: 'full', homeButton: false, touchIdRing: false,
